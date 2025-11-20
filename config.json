@@ -1,0 +1,35 @@
+{
+    "cora_cc": {
+        "dropout": 0.4,
+        "lam_smooth": 1,
+        "thrd_homo": 0.2,
+        "lam_kd": 1.0,
+        "tau": 0.8,
+        "aug_feat_rate": 0.4
+    },
+    "citeseer_cc": {
+        "dropout": 0.6,
+        "lam_smooth": 0.6,
+        "thrd_homo": 0.05,
+        "lam_kd": 0.3,
+        "tau": 0.8,
+        "aug_feat_rate": 0.2
+    },
+    "cora_ca": {
+        "lam_smooth": 0.4,
+        "thrd_homo": 0.1,
+        "lam_kd": 0.1,
+        "tau": 0.8,
+        "aug_feat_rate": 0.8,
+        "weight_decay": 0.0001
+    },
+    "dblp_ca": {
+        "lam_smooth": 0.8,
+        "thrd_homo": 0.1,
+        "tau": 0.8,
+        "lam_kd": 0.4,
+        "aug_feat_rate": 0.1,
+        "n_epochs": 400,
+        "weight_decay": 0.0001
+    }
+}
